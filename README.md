@@ -344,6 +344,6 @@ Dette er et hobbyprosjekt uten tilknytning til Ruter AS eller Entur AS.
   </picture>
 </a>
 
-Made by [Morten Victor Nordbye](https://github.com/mortennordbye)
+Made by [Morten Victor Nordbye](https://nordbye.it)
 
 </div>
